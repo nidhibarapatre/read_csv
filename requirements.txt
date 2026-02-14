@@ -1,0 +1,2 @@
+# Dependencies for reading large CSV files
+pandas>=2.0.0
